@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>País</title>
+</head>
+<body>
+    <h1>Qual o seu País?</h1>
+    <span style="opacity: 0.8;">(primeira letra Maiúscula)</span><br><br>
+    <br>
+    Digite o seu País: <input type="text" id="pais">
+    <input type="button" value="Buscar" onclick="buscar()">
+    <div style="font: normal 20px arial;" id="resultado">
+
+    </div>
+    <script>
+        function buscar() {
+        var pais = document.querySelector('#pais')
+        var resultado = document.querySelector('#resultado')
+            if(pais.value != 'Brasil'){
+                resultado.innerHTML = '<p>Você é <strong>estrangeiro</strong></p>'
+            }else {
+                resultado.innerHTML = '<p></p>Você é <strong>Bostileiro</strong></p>'
+            }
+        }
+    </script>
+</body>
+</html>
